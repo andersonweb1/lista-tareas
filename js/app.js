@@ -28,3 +28,21 @@ const pendingCount = document.querySelector("#pending-count");
 // Progreso
 const progresoTexto = document.querySelector("#progeso-texto");
 const progresoBarra = document.querySelector("#progreso-barra");
+
+
+
+// en este arreglo se agregaran todas las tareas
+let tareas = [];
+
+
+
+
+formulario.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const textoTarea = inputTarea.value.trim();
+
+    console.log(textoTarea);
+
+});
