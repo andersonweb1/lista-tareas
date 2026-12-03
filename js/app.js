@@ -37,12 +37,23 @@ let tareas = [];
 
 
 
+
 formulario.addEventListener("submit", function(event) {
 
     event.preventDefault();
 
     const textoTarea = inputTarea.value.trim();
 
-    console.log(textoTarea);
+    if (textoTarea === "") {
+
+        mensajeError.textContent = "Por favor, escribe una tarea.";
+
+        return;
+    }
+
+    mensajeError.textContent = "";
+
+    console.log("Tarea válida:", textoTarea);
 
 });
+
