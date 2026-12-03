@@ -37,8 +37,8 @@ let tareas = [];
 
 
 
-
-formulario.addEventListener("submit", function(event) {
+//esto es para que me actualice los contadore y el progrego
+formulario.addEventListener("submit", function (event) {
 
     event.preventDefault();
 
@@ -51,9 +51,33 @@ formulario.addEventListener("submit", function(event) {
         return;
     }
 
-    mensajeError.textContent = "";
 
-    console.log("Tarea válida:", textoTarea);
+        mensajeError.textContent = "";
+
+        // esto para guardar la tarea en el arreglo
+        tareas.push({
+            texto: textoTarea,
+            completada: false
+        });
+
+        // esto para crear un elemento en la lista
+        const nuevaTarea = document.createElement("li");
+
+
+        // esto para colorcar el texto de la tarea
+        nuevaTarea.textContent = textoTarea;
+
+
+        // esto para agregar la tarea al html
+        listaTareas.append(nuevaTarea);
+
+
+        // esto limpia todo el cambo de texto
+        inputTarea.value = "";
+
+        
+        // para ocultar el mensaje de la lista vacia
+        estadoTareas.hidden = true;
 
 });
 
