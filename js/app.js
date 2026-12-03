@@ -1,13 +1,13 @@
 // Form y campo de teexto
 
 const formulario = document.querySelector("#tareas-form");
-const inputTarea = document.querySelector("#tarea-input");
+const inputTarea = document.querySelector("#tareas-input");
 
 
 
 // Lista de tareas
 
-const listaTareas = document.querySelector("#Lista-tareas");
+const listaTareas = document.querySelector("#lista-tareas");
 
 
 
