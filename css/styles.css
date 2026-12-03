@@ -12,3 +12,118 @@ body {
     padding: 40px, 20px;
 }
 
+
+
+/* CONTENEDOR PRINCIPAL */
+.contenedor {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* TITULO */
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #222;
+}
+
+/* RESUMEN DE TAREAS */
+.resumen {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* PROGRESO */
+.progreso {
+    margin-bottom: 25px;
+}
+
+#progeso-texto {
+    text-align: center;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.barra-progreso {
+    width: 100%;
+    height: 12px;
+    background-color: #e5e7eb;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progreso-barra {
+    width: 0%;
+    height: 100%;
+    background-color: #22c55e;
+    transition: width 0.3s ease;
+}
+
+/* FORMULARIO */
+#tareas-form {
+    margin-bottom: 20px;
+}
+
+#tareas-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.campo-tarea {
+    display: flex;
+    gap: 10px;
+}
+
+#tareas-input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+}
+
+#tareas-input:focus {
+    border-color: #2563eb;
+}
+
+/* BOTONES */
+button {
+    padding: 11px 16px;
+    border: none;
+    border-radius: 6px;
+    background-color: #2563eb;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+/* MENSAJE DE ERROR */
+#error-mensaje {
+    color: #dc2626;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+/* MENSAJE DE LISTA VACIA */
+#estado-tareas {
+    text-align: center;
+    color: #777;
+    padding: 15px;
+}
+
+/* LISTA DE TAREAS */
+#lista-tareas {
+    list-style: none;
+}
