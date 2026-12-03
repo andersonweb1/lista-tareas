@@ -8,3 +8,23 @@ const inputTarea = document.querySelector("#tarea-input");
 // Lista de tareas
 
 const listaTareas = document.querySelector("#Lista-tareas");
+
+
+
+// Mensajes
+const mensajeError = document.querySelector("#error-mensaje");
+const estadoTareas = document.querySelector("#estado-tareas");
+
+
+
+
+// Contadores
+const totalCount = document.querySelector("#total-count");
+const completedCount = document.querySelector("#completed-count");
+const pendingCount = document.querySelector("#pending-count");
+
+
+
+// Progreso
+const progresoTexto = document.querySelector("#progeso-texto");
+const progresoBarra = document.querySelector("#progreso-barra");
