@@ -63,6 +63,8 @@ function actualizarContadores() {
     completedCount.textContent = completadas;
     pendingCount.textContent = pendientes;
 
+    estadoTareas.hidden = total > 0;
+
 }
 
 
