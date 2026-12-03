@@ -37,6 +37,28 @@ let tareas = [];
 
 
 
+
+// Esto me sirve para actualizar los controladores
+function actualizarContadores() {
+
+    const total = tareas.length;
+
+    const completadas = tareas.filter(function(tarea) {
+        return tarea.completada;
+    }).length;
+
+    const pendientes = total - completadas;
+
+    totalCount.textContent = total;
+    completedCount.textContent = completadas;
+    pendingCount.textContent = pendientes;
+
+}
+
+
+
+
+
 //esto es para que me actualice los contadore y el progrego
 formulario.addEventListener("submit", function (event) {
 
@@ -78,6 +100,9 @@ formulario.addEventListener("submit", function (event) {
         
         // para ocultar el mensaje de la lista vacia
         estadoTareas.hidden = true;
+
+        
+        actualizarContadores();
 
 });
 
