@@ -70,6 +70,36 @@ function actualizarContadores() {
 
 
 
+// esto crea y muestra uan tarea
+function mostrarTarea(textoTarea) {
+
+    const nuevaTarea = document.createElement("li");
+
+    const textoElemento = document.createElement("span");
+    textoElemento.textContent = textoTarea;
+
+    const botonCompletar = document.createElement("button");
+    botonCompletar.textContent = "Completar";
+    botonCompletar.type = "button";
+    botonCompletar.dataset.accion = "completar";
+
+    const botonEliminar = document.createElement("button");
+    botonEliminar.textContent = "Eliminar";
+    botonEliminar.type = "button";
+    botonEliminar.dataset.accion = "eliminar";
+
+    nuevaTarea.append(
+        textoElemento,
+        botonCompletar,
+        botonEliminar
+    );
+
+    listaTareas.append(nuevaTarea);
+}
+
+
+
+
 
 //esto es para que me actualice los contadore y el progrego
 formulario.addEventListener("submit", function (event) {
@@ -94,16 +124,8 @@ formulario.addEventListener("submit", function (event) {
         completada: false
     });
 
-    // esto para crear un elemento en la lista
-    const nuevaTarea = document.createElement("li");
-
-
-    // esto para colorcar el texto de la tarea
-    nuevaTarea.textContent = textoTarea;
-
-
-    // esto para agregar la tarea al html
-    listaTareas.append(nuevaTarea);
+    
+    mostrarTarea(textoTarea);
 
 
     // esto limpia todo el cambo de texto
