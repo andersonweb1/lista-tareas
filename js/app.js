@@ -168,7 +168,18 @@ listaTareas.addEventListener("click", function (event) {
     }
 
     if (boton.dataset.accion === "eliminar") {
-        console.log("Eliminar tarea");
+
+        const elementoTarea = boton.parentElement;
+
+        const textoTarea = elementoTarea.querySelector("span");
+
+        tareas = tareas.filter(function (tarea) {
+            return tarea.texto !== textoTarea.textContent;
+        });
+
+        elementoTarea.remove();
+
+        actualizarContadores();
     }
 
 });
