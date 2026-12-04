@@ -167,7 +167,9 @@ listaTareas.addEventListener("click", function (event) {
 
         tarea.completada = !tarea.completada;
         elementoTarea.classList.toggle("completada");
+
         boton.textContent = tarea.completada ? "Desmarcar" : "Completar";
+        boton.disabled = tarea.completada;
     }
 
     if (boton.dataset.accion === "eliminar") {
