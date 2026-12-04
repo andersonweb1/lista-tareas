@@ -73,12 +73,14 @@ function actualizarContadores() {
 
 
 // esto crea y muestra uan tarea
-function mostrarTarea(textoTarea) {
+function mostrarTarea(tarea) {
 
     const nuevaTarea = document.createElement("li");
 
+    nuevaTarea.dataset.id = tarea.id;
+
     const textoElemento = document.createElement("span");
-    textoElemento.textContent = textoTarea;
+    textoElemento.textContent = tarea.texto;
 
     const botonCompletar = document.createElement("button");
     botonCompletar.textContent = "Completar";
