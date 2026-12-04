@@ -34,6 +34,8 @@ const progresoBarra = document.querySelector("#progreso-barra");
 // en este arreglo se agregaran todas las tareas
 let tareas = [];
 
+let siguienteId = 1;
+
 
 
 
@@ -166,6 +168,8 @@ listaTareas.addEventListener("click", function (event) {
 
         actualizarContadores();
     }
+
+
 
     if (boton.dataset.accion === "eliminar") {
 
