@@ -9,7 +9,7 @@ body {
     font-family: Arial, Helvetica, sans-serif;
     background-color: #f4f6f8;
     color: #333;
-    padding: 40px, 20px;
+    padding: 40px 20px;
 }
 
 
@@ -126,4 +126,23 @@ button:hover {
 /* LISTA DE TAREAS */
 #lista-tareas {
     list-style: none;
+}
+
+
+
+/* TAREAS */
+#lista-tareas li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    margin-bottom: 10px;
+    background-color: #f4f6f8;
+    border-radius: 6px;
+}
+
+/* TAREA COMPLETADA */
+#lista-tareas li.completada span {
+    text-decoration: line-through;
+    color: #888;
 }
