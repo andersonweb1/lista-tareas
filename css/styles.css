@@ -146,3 +146,25 @@ button:hover {
     text-decoration: line-through;
     color: #888;
 }
+
+
+
+
+/* Diseñor responsivo */
+@media (max-width: 375px) {
+    .contenedor {
+        padding: 20px 15px;
+    }
+
+    .campo-tarea {
+        flex-direction: column;
+    }
+
+    .campo-tarea button {
+        width: 100%;
+    }
+
+    #lista-tareas li {
+        flex-wrap: wrap;
+    }
+}
