@@ -148,6 +148,11 @@ button:hover {
 }
 
 
+#lista-tareas li.completada {
+    background-color: #dcfce7;
+}
+
+
 
 
 /* Diseñor responsivo */
