@@ -151,46 +151,35 @@ formulario.addEventListener("submit", function (event) {
 
 // esto sirve para que cuando yo haga clink dectecte las tareas
 listaTareas.addEventListener("click", function (event) {
-
     const boton = event.target;
 
+    if (!boton.matches("button[data-accion]")) {
+        return;
+    }
+
+    const elementoTarea = boton.closest("li");
+    const idTarea = Number(elementoTarea.dataset.id);
+
     if (boton.dataset.accion === "completar") {
-
-        const elementoTarea = boton.parentElement;
-
-        const textoTarea = elementoTarea.querySelector("span");
-
         const tarea = tareas.find(function (tarea) {
-            return tarea.texto === textoTarea.textContent;
+            return tarea.id === idTarea;
         });
 
         tarea.completada = !tarea.completada;
-
         elementoTarea.classList.toggle("completada");
-
-        boton.textContent = tarea.completada
-            ? "Desmarcar"
-            : "Completar";
-
-        actualizarContadores();
+        boton.textContent = tarea.completada ? "Desmarcar" : "Completar";
     }
 
-
-
     if (boton.dataset.accion === "eliminar") {
-
-        const elementoTarea = boton.parentElement;
-
-        const textoTarea = elementoTarea.querySelector("span");
-
         tareas = tareas.filter(function (tarea) {
-            return tarea.texto !== textoTarea.textContent;
+            return tarea.id !== idTarea;
         });
 
         elementoTarea.remove();
-
-        actualizarContadores();
     }
 
+    actualizarContadores();
 });
+
+
 
