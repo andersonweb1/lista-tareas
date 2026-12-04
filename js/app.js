@@ -140,3 +140,19 @@ formulario.addEventListener("submit", function (event) {
 
 });
 
+
+// esto sirve para que cuando yo haga clink dectecte las tareas
+listaTareas.addEventListener("click", function(event) {
+
+    const boton = event.target;
+
+    if (boton.dataset.accion === "completar") {
+        console.log("Completar tarea");
+    }
+
+    if (boton.dataset.accion === "eliminar") {
+        console.log("Eliminar tarea");
+    }
+
+});
+
