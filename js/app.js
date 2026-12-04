@@ -124,7 +124,7 @@ formulario.addEventListener("submit", function (event) {
         completada: false
     });
 
-    
+
     mostrarTarea(textoTarea);
 
 
@@ -142,12 +142,29 @@ formulario.addEventListener("submit", function (event) {
 
 
 // esto sirve para que cuando yo haga clink dectecte las tareas
-listaTareas.addEventListener("click", function(event) {
+listaTareas.addEventListener("click", function (event) {
 
     const boton = event.target;
 
     if (boton.dataset.accion === "completar") {
-        console.log("Completar tarea");
+
+        const elementoTarea = boton.parentElement;
+
+        const textoTarea = elementoTarea.querySelector("span");
+
+        const tarea = tareas.find(function (tarea) {
+            return tarea.texto === textoTarea.textContent;
+        });
+
+        tarea.completada = !tarea.completada;
+
+        elementoTarea.classList.toggle("completada");
+
+        boton.textContent = tarea.completada
+            ? "Desmarcar"
+            : "Completar";
+
+        actualizarContadores();
     }
 
     if (boton.dataset.accion === "eliminar") {
