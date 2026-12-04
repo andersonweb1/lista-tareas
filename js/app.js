@@ -123,13 +123,17 @@ formulario.addEventListener("submit", function (event) {
     mensajeError.textContent = "";
 
     // esto para guardar la tarea en el arreglo
-    tareas.push({
+    const nuevaTarea = {
+        id: siguienteId,
         texto: textoTarea,
         completada: false
-    });
+    };
 
+    siguienteId++;
 
-    mostrarTarea(textoTarea);
+    tareas.push(nuevaTarea);
+
+    mostrarTarea(nuevaTarea);
 
 
     // esto limpia todo el cambo de texto
